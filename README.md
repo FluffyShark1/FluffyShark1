@@ -11,12 +11,17 @@
 - 🚀 Currently building **[Jotsort](https://jotsort.pages.dev)**: type or say anything, and AI files it into your calendar, tasks, notes, classes and money
 - ☁️ Shipping on **Cloudflare** Workers, Pages and D1, with **Claude** doing the AI
 - 🔒 Into security: Jotsort runs honeypots, honeytokens and real-time attack alerts
+- 🛠️ 7 projects and counting: full-stack web apps, productivity tools, in-browser AI and security challenges
 - 🌱 Always learning something new
 
 ### Things I code with
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,r,nodejs,cloudflare,sqlite,github" alt="HTML, CSS, JavaScript, Python, Java, R, Node.js, Cloudflare, SQLite, GitHub" />
-</a>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,r,bash" alt="HTML, CSS, JavaScript, TypeScript, Python, Java, R, Bash" />
+
+**Frameworks & tools**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,nodejs,cloudflare,sqlite,github" alt="React, Next.js, Tailwind CSS, Vite, Node.js, Cloudflare, SQLite, GitHub" />
+
+Also: Drizzle ORM · Zod · shadcn/ui and Radix · WebLLM (AI that runs in the browser) · Claude API
 
 ### What I'm building
 > **[Jotsort](https://jotsort.pages.dev)** · *private beta*
@@ -27,8 +32,8 @@
 <a href="https://github.com/FluffyShark1">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FluffyShark1&theme=github_dark" alt="GitHub profile details" />
 </a>
-<a href="https://jotsort.pages.dev">
-  <img src="./languages.svg" height="180" alt="Languages in Jotsort: JavaScript 85.7%, CSS 10.1%, Python 2.1%, HTML 1.2%, SQL 0.9%" />
+<a href="https://github.com/FluffyShark1">
+  <img src="./languages.svg" height="180" alt="Top languages across 7 projects: HTML 39.5%, JavaScript 30.6%, TypeScript 27.2%, Shell 1.7%, CSS 0.9%" />
 </a>
 
 ---
