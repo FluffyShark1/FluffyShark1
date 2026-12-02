@@ -27,6 +27,9 @@
 <a href="https://github.com/FluffyShark1">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FluffyShark1&theme=github_dark" alt="GitHub profile details" />
 </a>
+<a href="https://jotsort.pages.dev">
+  <img src="./languages.svg" height="180" alt="Languages in Jotsort: JavaScript 85.7%, CSS 10.1%, Python 2.1%, HTML 1.2%, SQL 0.9%" />
+</a>
 
 ---
 
