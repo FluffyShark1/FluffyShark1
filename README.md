@@ -19,16 +19,13 @@
 </a>
 
 ### What I'm building
-| | |
-|---|---|
-| **[Jotsort](https://jotsort.pages.dev)** | An AI organizer for students. Sorts anything you jot into the right place, syncs across devices, sends reminders, and tracks classes, shifts, money and running. Private beta. |
+> **[Jotsort](https://jotsort.pages.dev)** · *private beta*
+>
+> An AI organizer for students. Sorts anything you jot into the right place, syncs across devices, sends reminders, and tracks classes, shifts, money and running.
 
 ## My GitHub Stats
 <a href="https://github.com/FluffyShark1">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FluffyShark1&theme=github_dark" alt="GitHub profile details" />
-</a>
-<a href="https://github.com/FluffyShark1">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FluffyShark1&theme=github_dark" height="180" alt="Repos per language" />
 </a>
 
 ---
