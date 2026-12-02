@@ -15,7 +15,7 @@
 
 ### Things I code with
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,cloudflare,sqlite,github" alt="HTML, CSS, JavaScript, Python, Node.js, Cloudflare, SQLite, GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,r,nodejs,cloudflare,sqlite,github" alt="HTML, CSS, JavaScript, Python, Java, R, Node.js, Cloudflare, SQLite, GitHub" />
 </a>
 
 ### What I'm building
