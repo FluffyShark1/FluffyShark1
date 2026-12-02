@@ -1,17 +1,18 @@
 <h1 align="center">Hey, I'm Landon 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7DC4AF&center=true&vCenter=true&width=600&lines=Future+cybersecurity+professional+%F0%9F%9B%A1%EF%B8%8F;Built+a+224-challenge+CTF+platform;Honeypots+%2B+honeytokens+in+production;Breaking+things+to+learn+how+to+defend+them" alt="Future cybersecurity professional. Built a 224-challenge CTF platform. Honeypots and honeytokens in production." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7DC4AF&center=true&vCenter=true&width=600&lines=Future+cybersecurity+professional+%F0%9F%9B%A1%EF%B8%8F;Currently+building+Jotsort;Built+a+224-challenge+CTF+platform;Honeypots+%2B+honeytokens+in+production;Breaking+things+to+learn+how+to+defend+them" alt="Future cybersecurity professional. Currently building Jotsort. Built a 224-challenge CTF platform. Honeypots and honeytokens in production." />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-7DC4AF?style=for-the-badge&labelColor=0d1117" alt="Focus: Cybersecurity" />
-  <img src="https://img.shields.io/badge/Building-Secure%20web%20apps-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Building secure web apps" />
+  <a href="https://jotsort.pages.dev"><img src="https://img.shields.io/badge/Now%20building-Jotsort-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Now building: Jotsort" /></a>
   <img src="https://img.shields.io/badge/CTF-Creator-e34c26?style=for-the-badge&labelColor=0d1117" alt="CTF creator" />
 </p>
 
 ### 🛡️ About Me
 - 🎯 Student working toward a career in **cybersecurity**
+- 🚀 Right now I'm focused on **[Jotsort](https://jotsort.pages.dev)**, an AI organizer for students that I'm building with security at its core
 - 🚩 I **build capture-the-flag competitions**: challenges, scoring, and the platform they run on
 - 🔐 I design apps **security-first**: verified sign-in, hashed sessions, strict browser policies, rate limits, and live attack detection
 - 🍯 My production app runs **honeypots and honeytokens** that alert my phone the moment someone probes it
@@ -24,7 +25,24 @@
 
 ---
 
-## 🚩 Featured: CTF Platform
+## 🚀 Current Focus: Jotsort
+> **[jotsort.pages.dev](https://jotsort.pages.dev)** · *private beta with invited testers*
+
+An AI organizer for students: type or say anything, and it files it into your calendar, tasks, notes, classes, shifts, money, and workouts. Syncs across devices, works offline, and sends reminders as phone notifications.
+
+**🛡️ Built with defense in depth**
+- **Authentication:** Google sign-in with full token signature checks, invite-only accounts, and guessing limits
+- **Sessions:** random 256-bit tokens in HttpOnly, Secure cookies, stored only as SHA-256 hashes
+- **Request protection:** CSRF and origin checks, a strict Content Security Policy, and clickjacking protection
+- **Abuse limits:** per-user AI limits, a hard spending cap, a storage cap, and feedback throttling
+- **Deception:** honeypots for scanners, hidden bait endpoints, and **honeytokens** that identify where a stolen fake key came from
+- **Detection:** real-time attack alerts to my phone and a 30-day security event log
+
+`Cloudflare Workers` `D1` `Claude API` `Web Push` `JavaScript`
+
+---
+
+## 🚩 Featured Security Project: CTF Platform
 > 🔒 *Private repo: it contains the competition's answer flags*
 
 An educational capture-the-flag competition I built from scratch and run on Cloudflare's edge.
@@ -38,12 +56,6 @@ An educational capture-the-flag competition I built from scratch and run on Clou
 `Cloudflare Workers` `D1` `JavaScript` `HTML/CSS`
 
 ## 🗂️ Other projects
-
-**[Jotsort](https://jotsort.pages.dev)** · AI organizer for students · *private beta*
-> Type or say anything and AI files it into your calendar, tasks, notes, classes, and money. Built with defense in depth:
-> Google sign-in with signature checks · SHA-256 hashed session tokens · CSRF and origin checks · strict CSP · per-user rate limits and a hard AI budget cap · **honeypots, honeytokens, and real-time attack alerts** with a 30-day security log
->
-> `Cloudflare Workers` `D1` `Claude API` `Web Push`
 
 **TalentIQ** · Career-fair recruiting prototype · 🔒 *private*
 > QR check-in, resume intake, recruiter notes, and an AI assistant that runs entirely in the browser. **Audit trail** for workflow changes, **version checks** that prevent silent overwrites, **human approval gates** before anything advances, and synthetic candidate data so no real person's information is used.
