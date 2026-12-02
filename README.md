@@ -83,7 +83,7 @@ Also: Drizzle ORM · Zod · shadcn/ui and Radix · WebLLM (AI that runs in the b
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FluffyShark1&theme=github_dark" alt="GitHub profile details" />
 </a>
 <a href="https://github.com/FluffyShark1">
-  <img src="./languages.svg" height="180" alt="Top languages across 7 projects: HTML 39.5%, JavaScript 30.6%, TypeScript 27.2%, Shell 1.7%, CSS 0.9%" />
+  <img src="./languages.svg" height="220" alt="Top languages across 7 projects: HTML 39.5%, JavaScript 30.6%, TypeScript 27.2%, Shell 1.7%, CSS 0.9%, Python under 0.1%. Also Java and R." />
 </a>
 
 ---
